@@ -9,6 +9,11 @@ DSH、Codex CLI、Claude Code 等）都能直接把它当 OpenAI / Responses / A
 > 并自行遵守 TeleAgent 的服务条款与当地法律。仅供个人自用，**不要**对外提供代理服务、
 > 转售额度或绕过计费。
 
+> **版本支持**：本项目适配 **TeleAgent 桌面端 3.1.1 及以下版本**。
+> **3.2.0 及以后版本尚未适配**——3.2.0 内核有三处变更（配置环境变量改名、请求版本校验收紧、
+> 工具禁用机制变化），当前可能无法正常使用；升级前请留意
+> [docs/UPGRADE-3.2.0.md](docs/UPGRADE-3.2.0.md) 与 [docs/ISSUE-3.2.0.md](docs/ISSUE-3.2.0.md)。
+
 ```
 客户端 (OpenAI / Responses / Anthropic 协议)
    │  POST /v1/chat/completions · /v1/responses · /v1/messages
